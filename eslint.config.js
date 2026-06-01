@@ -55,6 +55,7 @@ export default defineConfigWithVueTs(
             'vite.config.ts',
             'resources/js/actions/**',
             'resources/js/components/ui/*',
+            'resources/js/components/Base/**',
             'resources/js/routes/**',
         ],
     },

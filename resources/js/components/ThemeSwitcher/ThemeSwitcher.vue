@@ -105,7 +105,7 @@ const imageAssets = import.meta.glob<{
               <div
                 class="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-3.5 mt-5"
               >
-                <div v-for="colorScheme in colorSchemes">
+                <div v-for="colorScheme in colorSchemes" :key="colorScheme">
                   <div
                     @click="(event: MouseEvent) => {
                       event.preventDefault();

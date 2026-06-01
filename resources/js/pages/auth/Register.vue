@@ -50,7 +50,7 @@ const submit = () => {
             <p v-for="(error, key) in form.errors" :key="key">{{ error }}</p>
           </div>
 
-          <div class="mt-6">
+          <form class="mt-6" @submit.prevent="submit">
             <FormLabel>Nombre*</FormLabel>
             <FormInput
               v-model="form.name"
@@ -95,7 +95,7 @@ const submit = () => {
                 {{ form.processing ? 'Registrando...' : 'Crear Cuenta' }}
               </Button>
             </div>
-          </div>
+          </form>
         </div>
       </div>
     </div>

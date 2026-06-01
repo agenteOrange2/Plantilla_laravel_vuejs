@@ -5,7 +5,7 @@ import { useRoute } from "vue-router";
 import { onMounted, computed } from "vue";
 
 const route = useRoute();
-const Component = computed(() => getTheme(themeStore.theme).component);
+const themeComponent = computed(() => getTheme(themeStore.theme).component);
 
 const themeStore = useThemeStore();
 const switchTheme = (theme: Themes["name"]) => {
@@ -26,6 +26,6 @@ onMounted(() => {
 <template>
   <div>
     <ThemeSwitcher />
-    <Component />
+    <component :is="themeComponent" />
   </div>
 </template>

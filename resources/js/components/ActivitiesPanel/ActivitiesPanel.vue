@@ -100,7 +100,7 @@ const props = withDefaults(defineProps<MainProps>(), {
                       <div class="grid grid-cols-1 gap-4 my-3.5">
                         <template
                           v-for="(file, fileKey) in faker.uploadedFiles"
-                          :key="fakerKey"
+                          :key="fileKey"
                         >
                           <div
                             class="flex items-center pl-5 pr-2.5 py-4 border rounded-[0.6rem] border-slate-200/80 bg-slate-50/70"

@@ -2,7 +2,7 @@
 import RazeLayout from '@/layouts/RazeLayout.vue';
 import Lucide from '@/components/Base/Lucide';
 
-const props = defineProps<{
+defineProps<{
     canLogin: boolean;
     canRegister: boolean;
     laravelVersion: string;
