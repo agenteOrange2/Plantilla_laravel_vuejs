@@ -1,24 +1,25 @@
 <script setup lang="ts">
-import { provide, ref, computed, type ComputedRef } from "vue";
+import { provide, ref, computed } from 'vue';
+import type { ComputedRef } from 'vue';
 
 export type ProvidePreview = ComputedRef<boolean>;
 
 const previewCode = ref(true);
 
 provide<ProvidePreview>(
-  "preview",
-  computed(() => previewCode.value)
+    'preview',
+    computed(() => previewCode.value),
 );
 </script>
 
 <template>
-  <div>
-    <slot
-      :toggle="
-        () => {
-          previewCode = !previewCode;
-        }
-      "
-    ></slot>
-  </div>
+    <div>
+        <slot
+            :toggle="
+                () => {
+                    previewCode = !previewCode;
+                }
+            "
+        ></slot>
+    </div>
 </template>
