@@ -1,11 +1,11 @@
 import { createInertiaApp } from '@inertiajs/vue3';
 import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
+import { createPinia } from 'pinia';
 import type { DefineComponent } from 'vue';
 import { createApp, h } from 'vue';
-import { createPinia } from 'pinia';
+import { initializeTheme } from '@/composables/useAppearance';
 import { ZiggyVue } from '../../vendor/tightenco/ziggy';
 import '../css/app.css';
-import { initializeTheme } from '@/composables/useAppearance';
 
 const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
 

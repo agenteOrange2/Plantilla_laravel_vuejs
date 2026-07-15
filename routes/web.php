@@ -11,8 +11,4 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::inertia('dashboard', 'DashboardOverview1')->name('dashboard');
 });
 
-Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () {
-    Route::inertia('dashboard', 'admin/Dashboard')->name('dashboard');
-});
-
 require __DIR__.'/settings.php';
